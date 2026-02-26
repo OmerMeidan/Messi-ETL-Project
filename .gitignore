@@ -1,0 +1,15 @@
+# Credentials
+.kaggle/
+kaggle.json
+
+# Python Virtual Environment
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Data & Outputs (Better to let the script download them)
+data.csv
+*.zip
+messi_seasonal_stats_clean.csv
